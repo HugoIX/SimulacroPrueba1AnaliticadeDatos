@@ -1,0 +1,16 @@
+[project]
+name = "retailco-analysis"
+version = "0.1.0"
+description = "Prueba de desempeño Analítica de Datos Jr - RetailCo"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "pandas>=2.0.0",
+    "psycopg2-binary>=2.9.9",
+    "python-dotenv>=1.0.0",
+    "matplotlib>=3.7.0",
+    "reportlab>=4.0.0",
+]
+
+[tool.uv]
+package = false
